@@ -1,189 +1,78 @@
 ---
-title: VLESS Reality Proxy Node Setup Tutorial
-type: docs
+title: "Nextin Download & Usage Guide: Free Proxy Client for Apple Devices (2026)"
+description: "Complete illustrated tutorial on downloading and using Nextin (a free Clash Meta / Mihomo based proxy client) on iPhone, iPad, Mac and other Apple devices. Includes how to get a US Apple ID for region-restricted App Stores and import airport subscription nodes."
+keywords:
+  - Nextin
+  - Nextin download
+  - Nextin tutorial
+  - Apple proxy client
+  - Clash Meta iOS
+  - Nextin subscription
+  - US Apple ID
+  - Mihomo iOS
+weight: 10
 ---
 
-## Introduction to VLESS
+# What is Nextin?
 
-VLESS is a lightweight proxy protocol developed by the [V2Ray](https://en.wikipedia.org/wiki/V2Ray) project. It is a simplified version of the VMess protocol. The VLESS structure is simpler, with lower processing overhead, relying on the transport layer (such as TLS) for encryption protection. It provides faster speed, lower CPU usage, and supports multiple transport methods including [TCP](https://en.wikipedia.org/wiki/Transmission_Control_Protocol), mKCP, WebSocket, HTTP/2, and gRPC. It is usually used with TLS for security and supports a fallback mechanism that can disguise the proxy as a normal website. Almost all proxy clients support VLESS, such as [v2rayNG](https://getfreevpn.info/zh/docs/vpn%E6%95%99%E7%A8%8B/%E4%B8%8B%E8%BD%BD%E5%92%8C%E4%BD%BF%E7%94%A8v2rayNG-VPN/), [v2box](https://v2box.pro/), [hiddify](https://hiddify.me/), [karing](https://karing.biz/), [sing-box](https://sing-box.info/), [shadowrocket](https://shadowrocket.ink/), and [stash](https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349).
+**Nextin is a free proxy client that runs on Apple devices.**
 
-## Steps to Set Up a VLESS Reality Proxy Node
+Developed by NEXTIN INC and powered by the **Clash Meta (now Mihomo) core**, it is available on the App Store with the subtitle “Proxy client powered by Clash”. It does not provide any nodes by itself — you need to import a subscription or individual nodes to use it. It is positioned similarly to tools such as Shadowrocket, Stash, [v2box](https://v2box.pro/zh), and Clash Verge, but places stronger emphasis on simple configuration and a native experience.
 
-### 1. VPS Introduction
+## Key Features
 
-First, prepare a VPS based on your needs. VPS from regions like Taiwan, the U.S., Japan, or Hong Kong are all fine. Generally, the closer the VPS is to your location, the faster the speed. Below are several affordable VPS providers for your reference:
+- **Free to download and use** (the App Store lists in-app purchases, but the core functionality is free; nodes are charged separately by service providers).
+- **Supported platforms**: iPhone / iPad (iOS 15+ / iPadOS 15+), Apple Silicon Mac (macOS 12+), Apple TV (tvOS 17+), Apple Vision Pro. There is currently **no official Android or Windows version**.
+- **Two import methods**:
+  1. Paste a Clash / Mihomo subscription link directly, or import YAML, node links, or QR codes.
+  2. Enter the “site identification code” provided by the service provider (airport), then log in with your account for one-click configuration (more beginner-friendly).
+- **Broad protocol support**: Shadowsocks / SSR, VMess, VLESS (including Reality, XTLS, XHTTP), Trojan, Hysteria / Hysteria2, TUIC, AnyTLS, and other mainstream protocols.
+- **Feature highlights**:
+  - Built-in intelligent routing (Rule mode / Global mode), with support for routing templates and custom rules.
+  - HTTPS rewriting, chained proxies, node speed testing, LAN sharing, and other advanced features.
+  - Native SwiftUI interface with support for widgets, Control Center, and iCloud sync.
+  - Some integrated service providers allow contacting customer support, viewing plans, and reading announcements directly inside the app.
 
-| Name | CPU | RAM | Disk | Bandwidth | Coupon | Price |
-|------|-----|-----|------|------------|---------|--------|
-| racknerd | 1h | 1G | 24G | 2T |  | [\$11.29/year](https://my.racknerd.com/index.php?rp=/store/new-year-specials&aff=6665) |
-| hostdare | 1h | 1.5G | 10G | 1T | DEAL50 | [\$12.99/year](https://bill.hostdare.com/aff.php?aff=3766&pid=113) |
-| cloudcone | 2 Core | 2G | 27G | 2T |  | [\$13.9/year](https://app.cloudcone.com.cn/vps/435/create?ref=11035&token=halloween-25-fs-ssd-vps-2) |
-| rarecloud | 1 Core | 768MB | 15G | 1T | SNOWMICRO1072 | [\$10.72/year](https://rarecloud.io/clients/aff.php?aff=738&pid=16) |
+## Download & Installation
 
-### 2. Purchase a VPS
+- Under normal circumstances, sign in with your Apple ID on an Apple device, open the App Store, and search for Nextin to download it.
+- However, the app is not available in the App Store of many countries and regions, making it impossible to download.
+- If you encounter this situation, the solution is to use a US Apple ID.
+- [Click here to purchase a US Apple ID](https://shop.bnb.lat/products/apple-id-us)
 
-[Using **rarecloud** as an example](https://rarecloud.io/kvm-vps/?aff=738):
-- Supports Alipay payment.
-- Use the coupon code provided above.
-- Set language preference, select **Debian 12**, and choose **Japan** or **Romania** as the location.
+![nextin-id-1001.png](https://nextin.ink/img/nextin-id-1001.png)
 
-![vless-1003.jpg](https://vless.app/img/vless-1003.jpg)
+1. Sign out of your current Apple ID and sign in with the purchased US Apple ID.
+2. Open the App Store, search for Nextin, and download it.
 
-After entering the promo code, you’ll see the discounted price.
+![nextin-id-1002.png](https://nextin.ink/img/nextin-id-1002.png)
 
-![vless-1001.jpg](https://vless.app/img/vless-1001.jpg)
+## Purchase and Import Nodes
 
-Proceed to checkout, and you can pay via PayPal, Alipay, or credit card.
+After installation, the app cannot be used directly — you need to import proxy nodes.
 
-![vless-1002.jpg](https://vless.app/img/vless-1002.jpg)
+Here we use the Wangji Kuaiche airport as an example:
 
-### 3. Connect to VPS
+1. [Click to open Wangji Kuaiche airport](https://1.jnk.ink/ad2RVl) and register an account with an email address.
 
-- After successful payment, you’ll receive an email containing the VPS IP and password.
+![nextin-id-1003.png](https://nextin.ink/img/nextin-id-1003.png)
 
-![vless-1004.jpg](https://vless.app/img/vless-1004.jpg)
+2. After successful registration, go to the “Store”, select a suitable plan, and complete the purchase.
 
-- Download [FinalShell](https://dl.hostbuf.com/finalshell3/finalshell_windows_x64.exe) and install it.  
-- [FinalShell Official Website](https://www.hostbuf.com/t/988.html)
-- Open the program → click the folder icon on the top left → select **SSH Connection (Linux)**.
+![nextin-id-1004.png](https://nextin.ink/img/nextin-id-1004.png)
 
-![vless-1005.jpg](https://vless.app/img/vless-1005.jpg)
+3. After purchase, click “Usage Tutorial” → “Universal Subscription” → copy the link.
+4. Open the Nextin app, paste the subscription address into the input field, and tap Next.
 
-- Enter:
-  - Name: any
-  - Host: VPS IP from email
-  - Username: root
-  - Password: password from email  
-- Click **OK** to connect.
+![nextin-id-1005.png](https://nextin.ink/img/nextin-id-1005.png)
 
-![vless-1006.jpg](https://vless.app/img/vless-1006.jpg)
+5. After successful import, tap the connect button in the center to connect to the network.
+6. Tap to select a node — you will see nodes from multiple regions available for selection.
 
-Once connected successfully, you’ll see the VPS interface.
+![nextin-id-1006.png](https://nextin.ink/img/nextin-id-1006.png)
 
-![vless-1007.jpg](https://vless.app/img/vless-1007.jpg)
+## Usage Tips
 
-### 4. Purchase a Domain Name
-
-- Go to [https://porkbun.com/](https://porkbun.com/)
-- Register and log in.
-- Navigate to your **Domain Management** section.
-
-![vless-1008.jpg](https://vless.app/img/vless-1008.jpg)
-
-Search for a cheap domain and pay via Alipay.
-
-![vless-1009.jpg](https://vless.app/img/vless-1009.jpg)
-
-After successful payment, locate the **DNS** settings.
-
-![vless-10091.jpg](https://vless.app/img/vless-10091.jpg)
-
-- Enter a subdomain name (e.g., `3xui`)
-- Enter your VPS IP address in the value field and click **Add**.
-
-![vless-10092.jpg](https://vless.app/img/vless-10092.jpg)
-
-### 5. Install 3x-ui
-
-Connect to your VPS via FinalShell and run the following commands:
-
-```
-apt install curl
-```
-
-![vless-10093.jpg](https://vless.app/img/vless-10093.jpg)
-
-```
-VERSION=v2.5.5 && bash <(curl -Ls "https://raw.githubusercontent.com/mhsanaei/3x-ui/$VERSION/install.sh") $VERSION
-```
-
-Press **Enter** when prompted.
-
-![vless-10094.jpg](https://vless.app/img/vless-10094.jpg)
-
-After installation, note down the **username, password, and URL** for later login.
-
-![vless-10095.jpg](https://vless.app/img/vless-10095.jpg)
-
-### 6. Apply for a Domain Certificate
-
-Run the following commands:
-
-```
-apt install certbot python3-certbot-nginx
-```
-
-Then:
-
-```
-certbot --nginx -d 3xui.yourdomain.com
-```
-
-Replace `yourdomain.com` with your actual domain.
-
-![vless-10097.jpg](https://vless.app/img/vless-10097.jpg)
-
-### 7. Configure 3x-ui
-
-Open Chrome and enter the URL you saved earlier.
-
-![vless-10098.jpg](https://vless.app/img/vless-10098.jpg)
-
-Go to **Panel Settings → Certificate**, enter your certificate and private key, then click **Save** and **Restart Panel**.
-
-![vless-10099.jpg](https://vless.app/img/vless-10099.jpg)
-
-Now replace the IP in the original URL with your subdomain:
-- Old: `http://your.ip.address:52983/...`
-- New: `http://3xui.yourdomain.com:52983/...`
-
-Access the new URL, log in, and go to **Inbound List → Add Inbound**.
-
-![vless-100992.jpg](https://vless.app/img/vless-100992.jpg)
-
-Enter a name for your inbound.
-
-![vless-100993.jpg](https://vless.app/img/vless-100993.jpg)
-
-Under **Reality**, click **Get new cert**, then **Add**.
-
-![vless-100994.jpg](https://vless.app/img/vless-100994.jpg)
-
-Your VLESS Reality node is now set up successfully!
-
-![vless-100995.jpg](https://vless.app/img/vless-100995.jpg)
-
-You can copy the node by clicking the QR code button and scanning or copying it.
-
-![vless-100996.jpg](https://vless.app/img/vless-100996.jpg)
-
-Example node configuration:
-
-```
-vless://931884c4-494f-4f35-ae55-10ae38f3da95@bjly.mene.lol:53518?encryption=none&flow=xtls-rprx-vision&security=reality&sni=tesla.com&fp=random&pbk=zFZlzd84FwymBun_YXSLNNz83vGJnUGi_34doZWr3Ac&sid=b83ffb&spx=%2F&type=tcp&headerType=none#Poland--rea--Client001%20-%20Cloned-200G
-```
-
-### 8、Recommended Proxy Providers
-
-If setting up your own node is too complicated, here are some affordable proxy service providers.
-
-* The following providers charge based on traffic usage. Their websites include software usage and installation tutorials.
-* After purchasing traffic, there is no time limit — the traffic remains valid until it is fully used.
-* If a website is inaccessible, it likely means it has been blocked; simply switch to another provider.
-
-| Name | Price | Traffic | Nodes |
-| :--- | :--- | :--- | :--- |
-| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
-| [Wangji Express](https://wjkc66.vip?c=REZUOC) | ¥7 | 20GB | 54 |
-| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
-| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
-| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
-| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
-| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
-| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
-
-For tutorials on importing nodes:
-- [Android (v2rayNG) Tutorial](https://v2rayng.4566.lol/)
-- [iOS (Shadowrocket) Tutorial](https://shadowrocket.4566.lol/)
-
-If you have any questions, contact: [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
+- Nextin itself is free; node traffic is provided by the airport service. Choose a plan according to your actual needs.
+- It is recommended to use Rule mode for intelligent routing — this usually saves traffic and provides more stable daily browsing.
+- If subscription updates fail, try updating manually or check your network environment.

@@ -24,24 +24,20 @@ weight: 10
 
 ---
 
-## 1. Бесплатные узлы, которые можно импортировать в Nextin (обновлено 17 декабря 2026)
+## 1. Бесплатные узлы, которые можно импортировать в Nextin (обновлено 22 декабря 2026)
 
 Nextin поддерживает вставку чистых ссылок на узлы или подписок Clash/Mihomo. Ниже приведены публично доступные бесплатные узлы (частота обновления и работоспособность не гарантируются; при выходе из строя своевременно заменяйте):
 
 ### Бесплатные ссылки на узлы (скопируйте и импортируйте)
 
 ```
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.72:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999?#%F0%9F%87%AE%F0%9F%87%B9IT%E6%84%8F%E5%A4%A7%E5%88%A9%E4%B8%A8yoyapai.com
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999?#%E2%9D%93%E6%9C%AA%E7%9F%A5%E4%B8%A8yoyapai.com
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&security=tls&sni=images.ctfassets.net&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AD%F0%9F%87%B0_HK_%E9%A6%99%E6%B8%AF_IPV4
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443?insecure=1&security=tls&sni=docs.microsoft.com&fp=chrome&type=tcp&headerType=none#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&security=tls&sni=docs.microsoft.com&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BCTW%E5%8F%B0%E6%B9%BE%E4%B8%A8yoyapai.com
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gg576O5Zu9IHwgVVNBIDEyIiwgImFkZCI6ICI3Ni45LjEwOS41MSIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqfCfh6pERV85fDMuMU1CL3MiLCAiYWRkIjogIjE1MS4yNDIuMzEuMTQxIiwgInBvcnQiOiAxMTM3MSwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2V9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.27:19999#%F0%9F%87%B2%F0%9F%87%BD%20%E5%A2%A8%E8%A5%BF%E5%93%A5%20%7C%20MEX%20%231
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.9:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%235
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.122.130.18:19999#shadowsocks-2206727266
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt3.h1clayd.click&path=%2F#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B%20%7C%20LTU
+vmess://eyJhZGQiOiAiNjQuMjA0LjE0Ny4xOTciLCAiYWlkIjogIjAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA4ODkzMDUiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAyMjEifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20889305
 ```
 
 > Примечание: Приведённые выше ссылки — публично доступные бесплатные узлы. Количество узлов и их работоспособность со временем меняются. Если обновление не удаётся, попробуйте другие публичные бесплатные источники или сразу перейдите к рекомендованным ниже платным аэропортам.

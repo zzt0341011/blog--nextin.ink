@@ -24,20 +24,23 @@ This article first shares **free nodes that can be directly imported into Nextin
 
 ---
 
-## 1. Free Nodes That Can Be Imported into Nextin (Updated December 22, 2026)
+## 1. Free Nodes That Can Be Imported into Nextin (Updated December 31, 2026)
 
 Nextin supports pasting pure node links or Clash/Mihomo subscriptions. The following are publicly shared free nodes (update frequency and availability are not guaranteed; please replace them promptly if they become invalid):
 
 ### Free Node Links (Copy and Import)
 
 ```
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gg576O5Zu9IHwgVVNBIDEyIiwgImFkZCI6ICI3Ni45LjEwOS41MSIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqfCfh6pERV85fDMuMU1CL3MiLCAiYWRkIjogIjE1MS4yNDIuMzEuMTQxIiwgInBvcnQiOiAxMTM3MSwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgInRscyI6ICJ0bHMiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2V9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.27:19999#%F0%9F%87%B2%F0%9F%87%BD%20%E5%A2%A8%E8%A5%BF%E5%93%A5%20%7C%20MEX%20%231
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.242.20.9:19999#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20ss-%20%235
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.122.130.18:19999#shadowsocks-2206727266
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt3.h1clayd.click&path=%2F#%F0%9F%87%B1%F0%9F%87%B9%20%E7%AB%8B%E9%99%B6%E5%AE%9B%20%7C%20LTU
-vmess://eyJhZGQiOiAiNjQuMjA0LjE0Ny4xOTciLCAiYWlkIjogIjAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA4ODkzMDUiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAyMjEifQ==#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20889305
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1&security=tls&sni=docs.microsoft.com&fp=chrome&type=tcp&headerType=none#%E9%A6%99%E6%B8%AF2%7C%40ripaojiedian
+vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2&type=tcp&headerType=none&host=ntl.vmagnum.win&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20%E8%8D%B7%E5%85%B0%20%7C%20NLD
+vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@ntl.vmagnum.win:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api.adhara.gripe&fp=firefox&alpn=h2&type=tcp&headerType=none#vless-2150292291
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&security=tls&sni=docs.microsoft.com&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%BCTW%E5%8F%B0%E6%B9%BE%E4%B8%A8yoyapai.com
+vless://9345b461-15bb-4df7-b838-39131b97c06c@sashvedete.xinkali.site:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sashvedete.xinkali.site&fp=firefox&pbk=g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8&type=tcp&headerType=none#Rose%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20VLESS%20%7C%203632
+vless://ed7a68f5-c9df-4bb3-af62-b2ce1a6ac4b2@static.clainarenos.cfd:443?encryption=none&security=reality&sni=static.clainarenos.cfd&fp=firefox&pbk=bjUEgJEJGII1poH7xdOzwJUiohV-U9Ah4eaCwdlww1Y&sid=34dc63a6398292a3&type=xhttp&path=%2Fcdn&mode=auto#Rose%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%202926
+vless://73c92711-93a4-42cc-8407-a294ca4e4aaf@us.soonteam.online:443?encryption=none&security=reality&sni=mongodb.com&fp=chrome&pbk=SWC2DB9isx_I970FiPmw-NO-SGlt-2NfGoTadJ-v-TU&sid=db&type=xhttp&host=www.speedtest.net&path=%2Fe%40SoonTeam&mode=auto#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%2013221
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@zedmodeon.zedmodeonfu.cyou:25565?encryption=mlkem768x25519plus.native.0rtt.lA3J-CWoPYtr3vNWkEPrQP5B22Wrsyu_Bb_qzRKAMnI&security=none&type=tcp&headerType=none#%F0%9F%8C%8D253720%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+vless://4abc0bd1-3eac-4715-b248-c77418a0c8a1@zedmodeon.zedmodeonfu.cyou:25565?encryption=mlkem768x25519plus.native.0rtt.lA3J-CWoPYtr3vNWkEPrQP5B22Wrsyu_Bb_qzRKAMnI&security=none&type=tcp&headerType=none#%40NexGozar%20%7C%209
+vless://64f59576-d568-4ef5-a041-83aad7f48f99@zerovpnn.duckdns.org:24445?encryption=none&security=reality&sni=www.microsoft.com&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&sid=5643afdd2793a08c&type=xhttp&path=%2F20bc1d07aa38#Rose%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20FI%20%7C%20VLESS%20%7C%201712
 ```
 
 > Note: The above links are publicly shared free nodes. The number of nodes and availability will change over time. If they cannot be updated, please try other public free sources or directly use the paid airports recommended below.
